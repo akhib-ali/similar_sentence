@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+env/
+
+# Model files
+*.pt
+*.bin
+*.pth
+*.h5
+
+# FAISS
+faiss_index.bin
+
+# SQLite database
+*.db
+
+# Excel / Data
+*.xlsx
+
+# SentenceTransformer / HuggingFace model folders
+fine_tuned_description_model/
+cache/
+models/
+
+# VS Code settings
+.vscode/
+
+# Git internal
+.DS_Store
